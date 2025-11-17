@@ -1,0 +1,99 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": ["Emma writes the expression 15x + 25 as 5(3x + 5). She says, “So, 5 is a factor of 15x + 25.” Is Emma correct?"],
+    "options": ["Yes", "No"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2",
+    "question": ["Liam writes the expression 30b + 50 as 10(3b + 5). He says, “So, 10 is a factor of 30b + 50 but (3b + 5) is not a factor of 30b + 50.” Is Liam correct?"],
+    "options": ["Yes", "No"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": ["Ava rewrites 18m + 15 as 3(6m + 5). She says, “So, 3 and (6m + 5) are factors of 18m + 15.” Is Ava correct?"],
+    "options": ["Yes", "No"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4",
+    "question": ["John is trying to factorise the expression: 2a(x + y) + 3(x + y). He says: “I can take (x + y) out from both terms and write it as: (2a + 3)(x + y)” Then he claims: “So, (x + y) and (2a + 3) are factors of the expression.” Is John’s claim true?"],
+    "options": ["Yes", "No"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": ["Sana is trying to factorise the expression: 3x(2a − b) − 4(2a − b). She says: “I can take (2a − b) out and write: (3x + 4)(2a − b)” Then she claims: “So, (3x + 4) and (2a − b) are factors of the expression.” Is Sana’s claim true?"],
+    "options": ["Yes", "No"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6",
+    "question": ["Factorise the expression to find its factors: 2a(c − 2d) + b(c − 2d). Which of the following is the correct pair of factors?"],
+    "options": ["2a and b", "(2a + b) and (c + 2d)", "(2a + b) and (c − 2d)", "Only factor is (c − 2d)"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q7",
+    "question": ["Factorise: 2a(p + q) + 3(p + q). Which of the following are the correct factors of the given expression?"],
+    "options": ["2a and (p + q)", "(p + q) and (2a + 3)", "(2a + 3) and (p − q)", "Only (p + q)"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8",
+    "question": ["Complete the following grid to find the product: (x+4)(x+2)"],
+    "options": ["a = 4x, b = 2", "a = 4x, b = 4x", "a = x, b = 4", "a = 4x, b = 2x"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q9",
+    "question": ["Evaluate the missing values in the following to find the product of (3x + 5) and (x + 2). What are the missing values a and b?"],
+    "options": ["a = 5x, b = 6x", "a = 6x, b = 9", "a = 5x, b = 9x", "a = 9x, b = 10x"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q10",
+    "question": ["Complete the following grid to find the product: (x + 4)(2x + 3). What are the missing values a and b?"],
+    "options": ["a = 2x, b = 12", "a = 2x², b = 12", "a = x², b = 5x", "a = 2x², b = −12"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11",
+    "question": ["Find the product of (2a + 3)(a + 5) using the following grid."],
+    "options": ["2a² + 13a + 15", "2a² − 13a + 15", "2a² + 13a − 15", "2a² − 7a + 15"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q12",
+    "question": ["Multiply (3b + 4)(b + 6) using the following grid. What is the simplified product?"],
+    "options": ["3b² + 10b + 24", "3b² − 22b + 24", "3b² + 18b + 24", "3b² + 22b + 24"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q13",
+    "question": ["Two students are using the FOIL method to multiply the two expressions (3a + 2) and (2a + 4). Who is correct?"],
+    "options": ["Only Student A", "Only Student B", "Both are correct", "Neither is correct"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q14",
+    "question": ["Two students are multiplying: (m + 3)(m + 6). Who is correct?"],
+    "options": ["Only Ishaan", "Only Aisha", "Both are correct", "Neither is correct"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q15",
+    "question": ["What is the result when you expand the expression (x + 4)(x + 3)?"],
+    "options": ["x² + x + 12", "x² + 12x + 7", "x² + 6x + 12", "x² + 7x + 12"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q16",
+    "question": ["Multiply: (a + 5)(a + 2)"],
+    "options": ["a² + 3a + 10", "a² − 10a + 3", "a² + 7a + 10", "a² − 3a − 10"],
+    "correct": 2
+  }
+]
+
